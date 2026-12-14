@@ -1,0 +1,61 @@
+body {
+    background-color: rgb(245, 245, 165);
+    font-family:sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin: 2rem;
+}
+
+.section-hobbies {
+    background-color: rgb(138, 138, 241);
+    border-radius: 15px;
+    color: white;
+    padding: 1rem;
+    display: block;
+    width: 50%;
+
+}
+#hobbiesList {
+    visibility: hidden;
+}
+
+.section-movies {
+    background-color: rgb(200, 153, 247);
+    border-radius: 15px;
+    color: white;
+    padding: 1rem;
+    width: 50%;
+
+}
+
+li {
+    border: 3px solid rgb(23, 110, 57);
+    padding: 0.5rem;
+}
+dt {
+    font-weight:600;
+    font-size: 40px;
+}
+dd {
+    color: rgb(23, 110, 57);
+}
+button {
+    margin: 1rem;
+    background-color: rgb(23, 110, 57);
+    font-family: sans-serif;
+    color: white;
+    padding: 0.5rem;
+    box-shadow: none;
+    font-weight:600;
+    border-radius: 8px;
+    border: none;
+    align-items: center;
+    justify-content: center;
+
+}
+button:hover {
+    background-color: rgb(196, 240, 213);
+    color: rgb(23, 110, 57);;
+}

@@ -84,6 +84,15 @@ form {
     display: flex;
     gap: 1rem;
 }
+.button {
+    background-color: #46c8dc;
+    padding: 1rem;
+    width: 80px;
+    border-radius: 10px;
+}
+.button:hover{
+    background-color: #4B9DA9;
+}
 footer{
     text-align: center;
 }
