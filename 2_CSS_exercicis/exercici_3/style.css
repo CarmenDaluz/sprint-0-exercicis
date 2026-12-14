@@ -1,0 +1,49 @@
+header {
+    text-align: center;
+    color: #324E90;
+    background: url("img/ola.png") no-repeat  right 50px center ;
+    background-size: 250px;
+
+    min-height: 200px;
+}
+body {
+    background-color: #FBFDD8;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #324E90;
+    padding: 2rem;
+
+}
+img {
+    width: 400px;
+    border-radius: 10px;
+   
+}
+div {
+    background-color: #CFD661;
+    width: 70%;
+    border-radius: 10px;
+    padding: 1rem;
+    margin: 1.5rem;
+}
+dd {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    text-align: justify;
+
+}
+dt {
+    color: #324E90;
+    font-weight: bolder;
+    font-size: xx-large;
+}
+h1 {
+    color: #324E90; 
+    font-weight: bolder;
+    font-size: 50px;
+}
+h2 {
+    color: #53A2C7;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight:200 ;
+    font-size: 35px;
+    text-align: right;
+}

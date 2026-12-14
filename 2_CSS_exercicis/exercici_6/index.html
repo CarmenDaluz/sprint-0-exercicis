@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Exercici repte final</title>
+        <link rel="stylesheet" href="style.css">
+        <style>
+
+        </style>
+    </head>
+
+    <body>
+        <nav>
+            <img src="./img/4911940.png" alt="Dev School Logo" class="logo">
+
+            <ul>
+                <li><a href="#inicio">Home</a></li>
+                <li><a href="#cursos">Workshops</a></li>
+                <li><a href="#precios">Prices</a></li>
+                <li><a href="#contacto">Contact</a></li>
+            </ul>
+        </nav>
+        <header>
+        <!-- LOGO -->
+        <!-- DESCRIPTION -->
+            <img class="navImg" src="./img/img_1.png" alt="code-photo" style="width: 100%; height: 200px; object-fit: cover;">
+            <h1> CODE ACADEMY </h1>
+            <p>Coding academy with hands-on classes, real-world projects, and working-industry teachers. <br> <b>Learn HTML, CSS, JavaScript, and React and make the leap into the tech sector</b>.</p>
+        </header>
+
+        <hr>
+
+        <main>
+    <!-- LLISTA CURSOS -->
+            <section class="workshops">
+                <h2>Workshops</h2>
+                <div class="grid">
+                    <div>
+                        <details>
+                            <summary><b>Fundaments with Python</b></summary> <!-- summary siempre 1 -->
+                            <!-- IMATGES --><!-- ENLLAÇOS -->
+                            <a href="https://itacademy.barcelonactiva.cat/" target="_blank"><img src="./img/34565_1.png" alt="Web icon picture" width="200"></a>
+                            <p>Start your coding journey by learning the essential building blocks of Python. 
+                                From variables and loops to functions and data structures, through hands-on exercises, 
+                                with no prior experience required.</p>
+                        </details>
+                    </div>
+
+                    <div>
+                        <details>
+                            <summary><b>Frontend</b></summary>
+
+                            <a href="https://itacademy.barcelonactiva.cat/" target="_blank"><img src="./img/34565.png" alt="link IT Academy" width="200"></a>
+                            <p>Start your web development journey by learning the essential building blocks of Frontend, 
+                                from semantic HTML and responsive CSS to interactive JavaScript, through hands-on projects, 
+                                with no prior experience required.</p>
+                        </details>
+                    </div> 
+
+                    <div>
+                        <details>
+                            <summary><b>Backend</b></summary>
+
+                            <a href="https://itacademy.barcelonactiva.cat/" target="_blank"><img src="./img/34565_2.png" alt="link IT Academy" width="200"></a>
+                            <p>Take your coding skills behind the scenes by learning the essential building blocks of Backend, 
+                                from server logic and APIs to databases and authentication, through hands-on exercises, 
+                                building powerful systems from scratch.</p>
+                        </details>
+                    </div> 
+
+                    <div>
+                        <details>
+                            <summary><b>Full-stack</b></summary>
+
+                            <a href="https://itacademy.barcelonactiva.cat/" target="_blank"><img src="./img/34565_3.png" alt="link IT Academy" width="200"></a>
+                            <p>Become a complete developer by connecting the essential building blocks of Full Stack, 
+                                from user interfaces to server architecture and deployment, through real-world projects, 
+                                ready to build end-to-end applications.</p>
+                        </details>
+                        
+                    </div>
+                </div>
+            </section>
+
+    <!-- TAULA PREUS -->
+            <section class="prices">
+        
+                <h2>Prices</h2>
+                <table style="width:600px">
+                    <caption>Workshop prices</caption>
+                    <tr>
+                        <th scope="col">Fundaments</th> <!-- el encabezado corresponde a una columna -->
+                        <th scope="col">Frontend</th>
+                        <th scope="col">Backend</th>
+                        <th scope="col">Full-stack</th>
+                    </tr>
+                    <tr>
+                        <td>Included</td>
+                        <td>3200€</td>
+                        <td>3200€</td>
+                        <td>3400€</td>
+                    </tr>
+
+                </table>
+            </section>
+
+    <!-- FORMULARI DE CONTACTE -->
+            <section class="contact">
+                <h2>Contact</h2>
+                <form action="/contact" method="POST">
+
+                    <fieldset>
+                        <legend>Choose your specialization</legend>
+
+                        <input type="radio" id="frontend" name="specialization" value="Frontend" required>
+                        <label for="frontend">Frontend</label><br>
+                        <input type="radio" id="backend" name="specialization" value="Backend">
+                        <label for="backend">Backend</label><br>
+                        <input type="radio" id="full-stack" name="specialization" value="Full-Stack">
+                        <label for="full-stack">Full-Stack</label><br>
+                    </fieldset><br>
+                    <div>
+                        <div>
+                            <label for="fname">First name:</label><br>
+                            <input type="text" id="fname" name="firstName" title="first name" required><br>
+                        </div><br>
+
+                        <div>
+                            <label for="lname">Last name:</label><br>
+                            <input type="text" id="lname" name="lastName" title="last name" required><br>
+                        </div> <br>
+                        
+                        <div>
+                            <label for="email">Email:</label><br>
+                            <input type="email" id="email" name="email" title="email" required><br>
+                        </div><br>
+
+                        <div>
+                            <label for="num">Phone number:</label><br>
+                            <input type="tel" id="num" name="phone" pattern="[0-9]{9}" title="Enter a 9-digit phone number" required><br>
+                        </div><br>
+
+                        <input type="submit" value="Send">
+                    </div>
+                </form>
+
+            </section>
+
+        </main>
+        <footer>
+            <p>© 2026 CODE-Academy. All Rights Reserved.</p> 
+        </footer>
+    </body>
+</html>

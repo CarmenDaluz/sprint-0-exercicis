@@ -1,0 +1,35 @@
+body {
+    background-color: rgb(245, 245, 165);
+    font-family:sans-serif
+}
+
+.section-hobbies {
+    background-color: rgb(138, 138, 241);
+    border-radius: 15px;
+
+    color: white;
+    padding: 1rem;
+    margin: 2rem;
+    
+}
+
+.section-movies {
+    background-color: rgb(200, 153, 247);
+    border-radius: 15px;
+
+    color: white;
+    padding: 1rem;
+    margin: 2rem;
+}
+
+li {
+    border: 3px solid rgb(23, 110, 57);
+    padding: 0.5rem;
+}
+dt {
+    font-weight:600;
+    font-size: 40px;
+}
+dd {
+    color: rgb(23, 110, 57);
+}
