@@ -108,7 +108,7 @@
     <!-- FORMULARI DE CONTACTE -->
             <section class="contact">
                 <h2>Contact</h2>
-                <form action="/contact" method="POST">
+                <form action="/contact" method="POST" id="miFormulario" name="miFormulario" onsubmit="return validateForm()">
 
                     <fieldset>
                         <legend>Choose your specialization</legend>
@@ -123,22 +123,27 @@
                     <div>
                         <div>
                             <label for="fname">First name:</label><br>
-                            <input type="text" id="fname" name="firstName" title="first name" required><br>
+                            <input type="text" id="fname" name="fname" title="first name" ><br>
                         </div><br>
 
                         <div>
                             <label for="lname">Last name:</label><br>
-                            <input type="text" id="lname" name="lastName" title="last name" required><br>
+                            <input type="text" id="lname" name="lastName" title="last name" ><br>
                         </div> <br>
                         
                         <div>
                             <label for="email">Email:</label><br>
-                            <input type="email" id="email" name="email" title="email" required><br>
+                            <input type="email" id="email" name="email" title="email" ><br>
                         </div><br>
 
                         <div>
                             <label for="num">Phone number:</label><br>
-                            <input type="tel" id="num" name="phone" pattern="[0-9]{9}" title="Enter a 9-digit phone number" required><br>
+                            <input type="tel" id="num" name="phone" pattern="[0-9]{9}" title="Enter a 9-digit phone number" ><br>
+                        </div><br>
+
+                        <div>
+                            <label for="messagge">Message</label>
+                            <input type="text" name="message"><br>
                         </div><br>
 
                         <input type="submit" value="Send" class="button">
@@ -151,5 +156,7 @@
         <footer>
             <p>© 2026 CODE-Academy. All Rights Reserved.</p> 
         </footer>
+    <script src="script.js"></script>
+
     </body>
 </html>
